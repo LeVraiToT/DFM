@@ -5,7 +5,7 @@ Notebooks exploring **Discrete Flow Matching (DFM)**.
 ## Notebooks
 
 - [`DFM_illustr.ipynb`](DFM_graphs/DFM_illustr.ipynb) — illustration of DFM for planar graph generation.
-- [`DFM_graphes_DFM.ipynb`](DFM_graphs/DFM_graphes_DFM.ipynb) — self-contained generation of undirected graphs with at most 7 nodes, using a masking bridge, model training, and visualizations.
+- [`DFM_graphes_DFM.ipynb`](DFM_graphs/DFM_graphes_DFM.ipynb) — self-contained generation of undirected graphs with variable sizes (4–9 nodes), using a masking bridge, model training, and visualizations.
 - [`DFM_gen_mem.ipynb`](DFM_generalization/DFM_gen_mem.ipynb) — comparison of factorized and joint posteriors for discrete words.
 
 ## Getting started
